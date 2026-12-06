@@ -1,0 +1,13 @@
+{
+  "name": "Latshift",
+  "short_name": "Latshift",
+  "description": "Location changer for iPhone",
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

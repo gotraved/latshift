@@ -1,0 +1,13 @@
+node_modules/
+web/dist/
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.env
+deploy/.env
+*.db
+.DS_Store
+.latshift-dev/
+*.tsbuildinfo
